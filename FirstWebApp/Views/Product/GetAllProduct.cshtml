@@ -1,0 +1,18 @@
+@model List<FirstWebApp.Models.Product>
+
+<h2>Products</h2>
+
+<table>
+@foreach (var product in Model)
+{
+    <li>
+        <ul>@product.Id</ul>
+        <ul>@product.Name</ul>
+        <ul>@product.Price</ul>
+        <ul>
+            <a href="/Product/GetProductById/@product.Id">Detail</a>
+            <a href="/Product/DeleteProductById/@product.Id">Delete</a>
+        </ul>
+    </li>
+}
+</table>
